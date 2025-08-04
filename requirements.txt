@@ -1,0 +1,11 @@
+regex
+requests
+tldextract
+beautifulsoup4
+python-whois
+favicon
+googlesearch-python
+colorama
+lxml
+numpy
+xgboost 
